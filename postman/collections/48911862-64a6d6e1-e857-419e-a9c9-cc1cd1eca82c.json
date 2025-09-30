@@ -30,7 +30,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n    \"name\": \"Luffy\"\n}",
+					"raw": "{\n    \"name\": \"Luffy\",\n    \"type\": \"Change in Request\"\n}",
 					"options": {
 						"raw": {
 							"language": "json"
